@@ -1,0 +1,31 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.class
+
+# Configuración local de cada máquina
+local.properties
+
+# Firma de release — NUNCA subir
+*.jks
+*.keystore
+keystore.properties
+keystore/
+
+# APK/AAB compilados (se publican en GitHub Releases, no en el repo)
+*.apk
+*.aab
+releases/
+
+# IDE / sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Herramientas de asistencia local
+.claude/settings.local.json

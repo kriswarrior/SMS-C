@@ -1,0 +1,24 @@
+# SMS-C
+
+> SMS-C es una app Android de código abierto (MIT) para enviar SMS con cifrado de extremo a extremo opcional (AES-256-GCM, PBKDF2-HMAC-SHA256), sin permiso de internet y con interfaz similar a Google Mensajes. Pensada para situaciones de crisis (desastres, censura, cortes de datos) donde la privacidad es clave. Estado: beta; tiene fallos conocidos con conexión inestable o muy lenta, mejora en desarrollo.
+> SMS-C is an open-source (MIT) Android app for sending SMS with optional end-to-end encryption (AES-256-GCM, PBKDF2-HMAC-SHA256), no internet permission, and a Google-Messages-like UI. Built for crisis situations. Beta: known issues on unstable/slow connections, fix in progress.
+
+## Documentación / Docs
+- [README (español)](README.md): qué es, instalación, uso, seguridad y limitaciones
+- [README (English)](README.en.md): overview, install, usage, security model, limitations
+- [Guía de uso](docs/USAGE.md): paso a paso y solución de problemas
+- [Cómo funciona](docs/HOW_IT_WORKS.md): esquema criptográfico, formato de mensaje `SMSC:`, arquitectura
+
+## Proyecto / Project
+- [Seguridad](SECURITY.md): modelo de amenazas y cómo reportar vulnerabilidades
+- [Contribuir](CONTRIBUTING.md)
+- [Licencias de terceros](THIRD_PARTY_NOTICES.md)
+- [Changelog](CHANGELOG.md)
+
+## Código clave / Key source
+- [MessageCrypto.kt](app/src/main/java/com/smsc/app/crypto/MessageCrypto.kt): cifrado y descifrado
+- [PasswordStore.kt](app/src/main/java/com/smsc/app/crypto/PasswordStore.kt): almacén de contraseñas en Android Keystore
+- [SmsSender.kt](app/src/main/java/com/smsc/app/sms/SmsSender.kt): envío de SMS
+
+## Optional
+- [CLAUDE.md](CLAUDE.md): contexto para asistentes de código
